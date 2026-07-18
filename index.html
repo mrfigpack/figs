@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Packs de figurinhas, memes, cantadas e respostas prontas para transformar qualquer conversa.">
+  <meta property="og:title" content="Mr FigPack &mdash; A figurinha certa para cada momento">
+  <meta property="og:description" content="Mais de 800 figurinhas para transformar suas conversas no WhatsApp.">
+  <meta property="og:image" content="og.png">
+  <title>Mr FigPack | Figurinhas para WhatsApp</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Mr FigPack &mdash; in&iacute;cio">
+        <span class="brand-mark">MF</span><span>Mr FigPack</span><span class="verified" aria-label="Perfil verificado"><i class="bi bi-patch-check-fill" aria-hidden="true"></i></span>
+      </a>
+      <nav aria-label="Navega&ccedil;&atilde;o principal">
+        <a href="#packs">Packs</a><a href="#detalhes">Detalhes</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">D&uacute;vidas</a>
+      </nav>
+      <a class="header-cta" href="#packs">Ver figurinhas <span><i class="bi bi-arrow-down" aria-hidden="true"></i></span></a>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span><i class="bi bi-stars" aria-hidden="true"></i></span> Sua conversa nunca mais ser&aacute; a mesma</div>
+        <h1>As melhores<br><em>figurinhas.</em></h1>
+        <p>Humor, memes, cantadas e respostas prontas para transformar qualquer grupo do WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#packs">Escolher meu pack <span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a>
+          <a class="button ghost" href="#como-funciona"><span class="play"><i class="bi bi-play-fill" aria-hidden="true"></i></span> Como funciona</a>
+        </div>
+        <div class="social-proof">
+          <div class="avatars" aria-hidden="true"><span><i class="bi bi-chat-dots-fill"></i></span><span><i class="bi bi-emoji-laughing-fill"></i></span><span><i class="bi bi-lightning-charge-fill"></i></span></div>
+          <div><strong>+800 figurinhas</strong><small>prontas para usar</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Est&aacute;tua cl&aacute;ssica com chiclete rosa, s&iacute;mbolo da Mr FigPack">
+        <div class="orbit orbit-one"><span>KKKK</span></div><div class="orbit orbit-two"><span><i class="bi bi-fire" aria-hidden="true"></i></span></div>
+        <div class="sticker-note note-one">MANDOU<br>BEM! <b><i class="bi bi-star-fill" aria-hidden="true"></i></b></div><div class="sticker-note note-two">EU NO<br>GRUPO</div>
+        <img src="hero-david.jpg" alt="Est&aacute;tua de Davi soprando uma bola de chiclete rosa">
+        <span class="spark spark-one"><i class="bi bi-stars" aria-hidden="true"></i></span><span class="spark spark-two"><i class="bi bi-stars" aria-hidden="true"></i></span>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Destaques da loja"><div>COMPRA SEGURA <span><i class="bi bi-stars" aria-hidden="true"></i></span> ENTREGA R&Aacute;PIDA <span><i class="bi bi-stars" aria-hidden="true"></i></span> PAGAMENTO &Uacute;NICO <span><i class="bi bi-stars" aria-hidden="true"></i></span> FIGURINHAS PARA WHATSAPP <span><i class="bi bi-stars" aria-hidden="true"></i></span></div></section>
+
+    <section class="catalog" id="packs">
+      <div class="section-heading">
+        <div><span class="kicker">VITRINE MR FIGPACK</span><h2>Escolha seu <em>pack.</em></h2></div>
+        <p>Encontre o seu tipo de humor e leve centenas de figurinhas direto para o WhatsApp.</p>
+      </div>
+      <div class="catalog-tools">
+        <div class="filters" aria-label="Filtrar por categoria">
+          <button class="active" type="button" data-filter="todos" aria-pressed="true">todos</button>
+          <button type="button" data-filter="combos" aria-pressed="false">combos</button><button type="button" data-filter="humor" aria-pressed="false">humor</button>
+          <button type="button" data-filter="frases" aria-pressed="false">frases</button><button type="button" data-filter="cultura pop" aria-pressed="false">cultura pop</button>
+          <button type="button" data-filter="ousadas" aria-pressed="false">ousadas</button>
+        </div>
+        <label class="search"><span><i class="bi bi-search" aria-hidden="true"></i></span><input id="pack-search" type="search" placeholder="Buscar pack..." aria-label="Buscar pack"></label>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>Nenhum pack encontrado. Tente outra busca ou categoria.</div>
+    </section>
+
+    <section class="pack-details" id="detalhes">
+      <div class="details-heading">
+        <div><span class="kicker">VEJA POR DENTRO</span><h2>Detalhes dos <em>packs.</em></h2></div>
+        <p>Troque de aba para conhecer cada cole&ccedil;&atilde;o sem sair da loja.</p>
+      </div>
+      <div class="detail-tabs" id="detail-tabs" role="tablist" aria-label="Detalhes dos packs"></div>
+      <div id="detail-panel-host"></div>
+    </section>
+
+    <section class="how" id="como-funciona">
+      <div class="how-intro"><span class="kicker">SEM COMPLICA&Ccedil;&Atilde;O</span><h2>Do clique ao<br><em>WhatsApp.</em></h2><p>Escolha, pague e receba por e-mail as instru&ccedil;&otilde;es para adicionar suas novas figurinhas.</p></div>
+      <div class="steps">
+        <article><span>01</span><div class="step-icon"><i class="bi bi-hand-index-thumb-fill" aria-hidden="true"></i></div><h3>Escolha o pack</h3><p>Compare os temas, quantidades e encontre seu favorito.</p></article>
+        <article><span>02</span><div class="step-icon"><i class="bi bi-credit-card-2-front-fill" aria-hidden="true"></i></div><h3>Fa&ccedil;a o pagamento</h3><p>Finalize com seguran&ccedil;a pelo Mercado Pago.</p></article>
+        <article><span>03</span><div class="step-icon"><i class="bi bi-envelope-check-fill" aria-hidden="true"></i></div><h3>Receba por e-mail</h3><p>Ap&oacute;s a compra, enviaremos as instru&ccedil;&otilde;es por e-mail. Se preferir, envie o comprovante pelas nossas redes sociais.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-section" id="duvidas">
+      <div><span class="kicker">N&Atilde;O SABE QUAL ESCOLHER?</span><h2>Comece pelo pack<br>que tem <em>tudo.</em></h2><p>Mais de 800 figurinhas, todos os temas e o melhor custo-benef&iacute;cio da loja.</p><a class="button dark" href="https://mpago.la/2EHo5Nx" target="_blank" rel="noopener noreferrer">Quero o Combo Completo <span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></a></div>
+      <div class="cta-stats"><strong>+800</strong><span>FIGURINHAS<br>EM UM S&Oacute; PACK</span></div>
+    </section>
+
+    <footer>
+      <div class="footer-main">
+        <a class="brand" href="#inicio"><span class="brand-mark">MF</span><span>Mr FigPack</span></a>
+        <p class="footer-contact">Contato: <a href="mailto:contato.mrfigpack@gmail.com">contato.mrfigpack@gmail.com</a></p>
+        <div class="social-links"><a href="https://www.instagram.com/mrfigpack/" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a><a href="https://www.tiktok.com/@mrfigpack" target="_blank" rel="noopener noreferrer"><i class="bi bi-tiktok" aria-hidden="true"></i> TikTok</a></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Mr FigPack. Todos os direitos reservados.</span><a href="#inicio">Voltar ao topo <i class="bi bi-arrow-up" aria-hidden="true"></i></a></div>
+    </footer>
+  </main>
+</body>
+</html>
